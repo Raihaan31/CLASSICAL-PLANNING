@@ -1,4 +1,7 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
+# Name : Raihaan Ahmed R 
+# REG : 212224040260
+# date : 03-12-2026
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
